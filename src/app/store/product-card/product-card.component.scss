@@ -1,0 +1,15 @@
+.card {
+  transition: transform 0.2s ease-in-out;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 10px 10px 5px 12px rgb(230, 94, 3);
+}
+.list-group-item-action:hover {
+  background-color: #f0f8ff;
+  cursor: pointer;
+}
+.prod_title h4 {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
